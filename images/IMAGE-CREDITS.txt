@@ -1,0 +1,67 @@
+DBI WEBSITE — IMAGE SOURCES
+============================
+
+All photography on this site is sourced from Pexels (free to use for
+commercial purposes, no attribution legally required — credits below
+are provided as good practice). Images are currently linked directly
+from Pexels' CDN, so the site works immediately with no large files
+to manage, no broken paths, and no missing assets in this /images
+folder.
+
+This folder is reserved for if/when you switch to local, self-hosted
+images (recommended for production — see "Going self-hosted" below).
+
+USED IN THE SITE
+-----------------
+1. Hero — Luxury Seaside Villa, interior
+   Photographer: Ahmet ÇÖTÜR
+   https://www.pexels.com/photo/luxury-seaside-villa-with-modern-interior-design-31817155/
+
+2. Brand Story — Stylish Modern Villa, exterior
+   Photographer: Viktoriia Kondratiuk
+   https://www.pexels.com/photo/stylish-modern-villa-17174768/
+
+3. Project — Whispering Pines Residence (villa + pool)
+   Photographer: Joachim Hoholm
+   https://www.pexels.com/photo/modern-luxury-villa-with-pool-in-sunlit-garden-29453302/
+
+4. Project — The Hampton Loft (living room)
+   Photographer: Lisa Anna
+   https://www.pexels.com/photo/interior-of-a-modern-minimalist-living-room-19836798/
+
+5. Project — Marble & Oak Kitchen
+   Photographer: Rana Matloob Hussain
+   https://www.pexels.com/photo/modern-luxury-kitchen-interior-design-with-marble-35189706/
+
+6. Project — The Foundry Loft (industrial loft)
+   Photographer: Rudi Du Preez
+   https://www.pexels.com/photo/minimalist-industrial-loft-with-large-windows-30599531/
+
+7. Project — The Aurelia Suite (bedroom)
+   Photographer: Max Vakhtbovycn
+   https://www.pexels.com/photo/bright-luxury-bedroom-interior-design-8135502/
+
+8. Project — Onyx Bath House (marble bathroom)
+   Photographer: Vecislavas Popa
+   https://www.pexels.com/photo/marble-interior-of-bathroom-with-toilet-3741317/
+
+9. People / Process — architectural drafting flat lay
+   Photographer: Thirdman
+   https://www.pexels.com/photo/pen-and-ruler-on-top-of-drawing-pad-5582585/
+
+GOING SELF-HOSTED
+------------------
+Hotlinking is fine for a first launch, but for production you should
+self-host so the site doesn't depend on Pexels' uptime or change its
+own image cropping/quality over time:
+
+1. Visit each URL above and click "Download" (free, no account needed
+   for the size used here).
+2. Save the files into this /images folder, e.g. hero.jpg,
+   story.jpg, project-01.jpg ... project-06.jpg, people.jpg.
+3. In index.html, replace each
+       src="https://images.pexels.com/photos/.../pexels-photo-....jpeg?..."
+   with
+       src="images/your-filename.jpg"
+4. Optionally compress with a tool like Squoosh (squoosh.app) before
+   replacing — keep hero/project images under ~300KB for fast loading.
